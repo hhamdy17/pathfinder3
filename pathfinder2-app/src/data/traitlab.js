@@ -1,0 +1,53 @@
+// TraitLab™ — 16 work personality traits (Accendo Technologies, Big Five / FFM grounded)
+// Order is fixed and must match TRAITLAB_DEMAND vectors below.
+
+export const TRAITLAB_TRAITS = [
+  { key: 'empathetic', label: 'Empathetic', desc: "Understands and feels what others are going through; sensitive to others' thinking." },
+  { key: 'modest', label: 'Modest', desc: 'Accepts individual limitations; maintains low profile on achievements.' },
+  { key: 'achievementOriented', label: 'Achievement Oriented', desc: 'Ambitious in goal setting; wants to go above and beyond.' },
+  { key: 'reliable', label: 'Reliable', desc: 'Dutiful and responsible; convicted to deliver promised work.' },
+  { key: 'ethical', label: 'Ethical', desc: 'Complies with rules and regulations; strict with enforcement.' },
+  { key: 'organised', label: 'Organised', desc: 'Well-structured; plans and prioritises tasks systematically.' },
+  { key: 'decisive', label: 'Decisive', desc: 'Firm with decisions; makes timely calls.' },
+  { key: 'persuasive', label: 'Persuasive', desc: 'Influences and gains support easily; convincing.' },
+  { key: 'directive', label: 'Directive', desc: 'Takes control of things; provides clear direction; likes taking the lead.' },
+  { key: 'cooperative', label: 'Cooperative', desc: 'Works well in teams; avoids confrontation.' },
+  { key: 'sociable', label: 'Sociable', desc: 'Builds rapport with a wide network; enjoys social settings.' },
+  { key: 'sociallyConfident', label: 'Socially Confident', desc: 'Comfortable in front of large audiences; unconcerned with how others view them.' },
+  { key: 'emotionallyStable', label: 'Emotionally Stable', desc: 'Aware of own emotions and keeps them regulated; calm under pressure.' },
+  { key: 'explorative', label: 'Explorative', desc: 'Excited to try new and novel approaches; open to change.' },
+  { key: 'imaginative', label: 'Imaginative', desc: 'Generates original ideas; unconventional; thinks out of the box.' },
+  { key: 'intellectual', label: 'Intellectual', desc: 'Enjoys abstract and theoretical conversation; likes solving complex problems.' },
+];
+
+// 55 programmes × 16 traits, scale 1–10. O*NET-anchored, cross-referenced to TraitLab facet definitions.
+export const TRAITLAB_DEMAND = {
+  1: [4,5,7,8,7,8,7,5,6,6,5,6,7,7,5,8], 2: [3,5,7,9,9,9,8,4,6,5,4,5,8,6,3,9],
+  3: [3,5,7,9,7,8,8,4,6,5,4,5,7,7,4,9], 4: [3,5,7,9,7,8,8,4,6,5,4,5,7,7,4,9],
+  5: [4,5,8,8,8,8,8,6,6,5,5,6,7,8,5,9], 6: [5,5,7,8,7,8,7,7,7,7,6,6,7,7,5,8],
+  7: [5,6,7,8,9,8,6,6,6,7,6,6,7,8,5,8], 8: [3,5,8,9,7,8,8,4,6,5,4,5,7,7,4,9],
+  9: [3,5,8,9,7,8,8,4,6,5,4,5,7,8,4,9], 10: [3,5,7,9,9,9,8,4,6,5,4,5,8,6,3,9],
+  11: [4,5,7,9,9,9,8,5,6,5,4,5,8,5,3,8], 12: [3,5,8,9,7,8,8,4,6,5,4,5,7,7,5,9],
+  13: [3,5,8,8,7,8,8,4,6,5,4,5,7,8,5,9], 14: [5,5,7,8,6,7,7,7,6,7,7,7,7,9,9,7],
+  15: [5,5,7,8,6,7,7,7,6,7,7,7,7,9,9,7], 16: [5,5,8,8,6,7,7,6,6,7,7,7,7,9,10,7],
+  17: [5,6,7,9,9,9,8,6,6,6,5,6,8,5,3,8], 18: [5,6,7,9,10,9,8,6,6,5,5,6,8,5,3,8],
+  19: [4,5,8,8,8,8,9,7,7,5,5,7,7,7,4,9], 20: [4,5,8,9,8,9,8,6,6,5,5,6,7,7,4,8],
+  21: [5,6,7,9,9,8,8,7,7,6,6,7,8,5,3,7], 22: [3,5,8,8,8,8,9,7,7,5,5,6,7,7,4,9],
+  23: [4,5,8,8,8,8,8,7,6,5,5,6,7,8,5,8], 24: [3,5,8,9,8,9,8,4,5,5,4,5,8,5,3,10],
+  25: [3,5,8,9,8,9,8,4,5,5,4,5,8,6,4,10], 26: [3,5,8,9,8,9,8,5,6,5,4,5,7,7,4,9],
+  27: [4,5,8,8,8,8,9,7,7,5,5,6,7,8,5,8], 28: [5,5,7,8,7,8,8,8,8,7,7,8,7,7,5,7],
+  29: [5,5,7,8,7,8,7,8,7,7,7,8,7,8,6,7], 30: [5,5,8,8,7,8,9,8,9,7,7,8,7,8,6,7],
+  31: [4,5,8,8,7,8,8,7,7,6,6,7,7,8,5,8], 32: [4,5,8,8,7,8,8,7,7,6,6,7,7,7,4,9],
+  33: [8,5,7,8,7,8,7,8,7,8,8,8,7,6,4,6], 34: [6,5,8,9,8,9,8,7,7,7,7,7,7,7,5,7],
+  35: [6,5,7,8,7,8,8,8,8,7,8,8,7,7,5,7], 36: [5,5,7,8,7,8,8,7,7,7,6,7,7,6,4,7],
+  37: [6,5,7,7,6,7,7,9,8,7,8,9,7,8,7,6], 38: [5,5,7,7,6,7,7,9,8,7,8,9,7,9,7,6],
+  39: [7,5,7,7,6,7,7,8,7,8,8,8,7,7,6,6], 40: [7,5,7,8,7,8,7,8,7,8,8,8,7,7,6,6],
+  41: [7,5,7,8,7,8,8,8,8,8,8,8,7,7,6,6], 42: [5,5,7,8,8,8,8,7,7,7,7,8,7,7,5,7],
+  43: [6,5,7,7,6,7,7,9,7,7,8,9,7,8,7,7], 44: [6,5,7,8,7,8,8,8,7,7,7,8,7,7,5,8],
+  45: [9,5,6,8,7,7,7,7,6,8,8,8,7,6,5,7], 46: [3,5,8,9,8,9,8,4,6,5,4,5,7,6,4,9],
+  47: [3,5,8,9,8,9,8,4,7,5,4,5,7,7,5,9], 48: [3,5,8,9,7,9,7,4,6,5,4,5,7,6,4,9],
+  49: [3,5,8,9,8,9,8,4,6,5,4,5,7,7,4,9], 50: [4,5,8,9,8,8,8,5,6,5,5,5,7,6,4,8],
+  51: [5,5,7,8,6,8,7,7,7,7,6,7,7,8,9,7], 52: [4,5,7,8,6,7,6,7,6,6,6,7,7,8,9,6],
+  53: [4,5,7,8,5,7,6,6,6,6,6,7,7,8,10,5], 54: [5,5,7,7,6,7,7,9,7,7,8,9,7,8,9,6],
+  55: [5,5,8,8,7,9,7,7,7,6,6,7,7,8,8,8],
+};
